@@ -73,7 +73,7 @@
 <div align="left">
   <img src="https://img.shields.io/badge/Focus-Angular%20%26%20Django-orange?style=for-the-badge" alt="Focus"/>
   <img src="https://img.shields.io/badge/Experience-5%2B%20Years-blue?style=for-the-badge" alt="Experience"/>
-  <img src="https://img.shields.io/badge/Location-Pakistan-green?style=for-the-badge" alt="Location"/>
+  <img src="https://img.shields.io/badge/Location-India-green?style=for-the-badge" alt="Location"/>
 </div>
 
 ```javascript
