@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-label="At a glance: 4+ years shipping production web apps (Angular, React, TypeScript). Currently at LeadRat CRM. Based in India. Now building LLM apps on top of a full stack: UI, API, agent, RAG, LLM, evals.">
+<title>At a glance: 4+ years shipping production web apps (Angular, React, TypeScript). Currently at LeadRat CRM. Based in India. Now building LLM apps on top of a full stack: UI, API, agent, RAG, LLM, evals.</title>
+<style>
+text{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
+.m{font-family:'JetBrains Mono','Fira Code','Cascadia Code','SF Mono',Consolas,Menlo,monospace}
+
+.d1{animation:d1 19s ease-in-out infinite}
+.d2{animation:d2 24s ease-in-out infinite}
+.d3{animation:d3 28s ease-in-out infinite}
+@keyframes d1{0%,100%{transform:translate(0,0)}50%{transform:translate(80px,40px)}}
+@keyframes d2{0%,100%{transform:translate(0,0)}50%{transform:translate(-90px,-35px)}}
+@keyframes d3{0%,100%{transform:translate(0,0)}50%{transform:translate(50px,-50px)}}
+.flow{stroke-dasharray:4 7;animation:flow 1.1s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-22}}
+.rv{animation:rv 1.2s cubic-bezier(.16,1,.3,1) both}
+@keyframes rv{from{opacity:0;transform:translateY(16px);filter:blur(10px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}
+@keyframes odo{from{transform:translateY(0)}}
+.b1{animation:bob 6s ease-in-out infinite}
+.b2{animation:bob 7s ease-in-out -2.3s infinite}
+.b3{animation:bob 5.4s ease-in-out -4.1s infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes mt{0%{transform:translateX(0);opacity:0}4%{opacity:1}28%{transform:translateX(-1100px);opacity:0}100%{transform:translateX(-1100px);opacity:0}}
+
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#03040A"/><stop offset="1" stop-color="#0A0D1A"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".2"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".05"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".12"/></linearGradient>
+<linearGradient id="bm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2DD4BF"/><stop offset=".5" stop-color="#38BDF8"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
+<pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#FFFFFF" stroke-opacity=".045"/></pattern>
+<pattern id="gridHi" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#A5C8FF" stroke-opacity=".2"/><circle cx="0" cy="0" r="1.4" fill="#A5C8FF" fill-opacity=".5"/></pattern>
+<radialGradient id="fadeG" cx=".5" cy=".35" r=".8"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+<mask id="fade"><rect width="1200" height="520" fill="url(#fadeG)"/></mask>
+<radialGradient id="spotG" cx=".15" cy=".35" r=".3"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/><animate attributeName="cx" values=".12;.88;.12" dur="18s" repeatCount="indefinite"/><animate attributeName="cy" values=".3;.7;.3" dur="13s" repeatCount="indefinite"/></radialGradient>
+<mask id="spot"><rect width="1200" height="520" fill="url(#spotG)"/></mask>
+<filter id="soft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="16"/></filter>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .6 0"/></filter>
+<clipPath id="clip"><rect width="1200" height="520" rx="24"/></clipPath>
+<radialGradient id="og0"><stop offset="0" stop-color="#2DD4BF" stop-opacity="0.16"/><stop offset=".5" stop-color="#2DD4BF" stop-opacity="0.056"/><stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/></radialGradient><radialGradient id="og1"><stop offset="0" stop-color="#38BDF8" stop-opacity="0.14"/><stop offset=".5" stop-color="#38BDF8" stop-opacity="0.049"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></radialGradient><radialGradient id="og2"><stop offset="0" stop-color="#F472B6" stop-opacity="0.12"/><stop offset=".5" stop-color="#F472B6" stop-opacity="0.042"/><stop offset="1" stop-color="#F472B6" stop-opacity="0"/></radialGradient>
+<linearGradient id="au" gradientUnits="userSpaceOnUse" x1="40" y1="0" x2="400" y2="0" spreadMethod="repeat"><stop offset="0" stop-color="#2DD4BF"/><stop offset=".3" stop-color="#38BDF8"/><stop offset=".6" stop-color="#818CF8"/><stop offset=".82" stop-color="#A78BFA"/><stop offset="1" stop-color="#2DD4BF"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="360 0" dur="6s" repeatCount="indefinite"/></linearGradient>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1200" height="520" fill="url(#bg)"/>
+<g class="d1"><circle cx="150" cy="420" r="320" fill="url(#og0)"/></g><g class="d2"><circle cx="800" cy="40" r="340" fill="url(#og1)"/></g><g class="d3"><circle cx="1150" cy="480" r="300" fill="url(#og2)"/></g>
+<rect width="1200" height="520" fill="url(#grid)" mask="url(#fade)"/><rect width="1200" height="520" fill="url(#gridHi)" mask="url(#spot)"/>
+<rect width="1200" height="520" filter="url(#grain)" opacity=".04"/>
+<rect x="36" y="52" width="22" height="3" rx="1.5" fill="#38BDF8" class="rv" style="animation-delay:0s"/><text x="68.0" y="58.0" font-size="13" font-weight="600" fill="#38BDF8" text-anchor="start" class="m rv" style="animation-delay:0s" letter-spacing="3">AT A GLANCE</text><text x="36.0" y="100.0" font-size="32" font-weight="700" fill="#F5F7FB" text-anchor="start" class="rv" style="animation-delay:0.12s" letter-spacing="-0.5">Full stack, now with the AI layer</text>
+<text x="1164.0" y="100.0" font-size="14" font-weight="500" fill="#5F6984" text-anchor="end" class="m rv" style="animation-delay:0.2s" letter-spacing="1">$ whoami</text>
+<clipPath id="tc4"><rect x="28" y="136" width="360" height="356" rx="20"/></clipPath>
+<g class="rv" style="animation-delay:0.15s"><rect x="28" y="136" width="360" height="356" rx="20" fill="#0A0D18" fill-opacity=".85" stroke="#FFFFFF" stroke-opacity=".08"/><g clip-path="url(#tc4)"><circle cx="388" cy="136" r="320" fill="#2DD4BF" opacity=".09"/></g></g>
+<path d="M48.0 136.0H368.0A20 20 0 0 1 388.0 156.0V472.0A20 20 0 0 1 368.0 492.0H48.0A20 20 0 0 1 28.0 472.0V156.0A20 20 0 0 1 48.0 136.0Z" fill="none" stroke="#2DD4BF" pathLength="1" stroke-linecap="round" stroke-dasharray="0.1 0.900" stroke-dashoffset="1" stroke-width="7" stroke-opacity=".16"><animate attributeName="stroke-dashoffset" values="1;0" dur="9s" begin="0.00s" repeatCount="indefinite"/></path><path d="M48.0 136.0H368.0A20 20 0 0 1 388.0 156.0V472.0A20 20 0 0 1 368.0 492.0H48.0A20 20 0 0 1 28.0 472.0V156.0A20 20 0 0 1 48.0 136.0Z" fill="none" stroke="#2DD4BF" pathLength="1" stroke-linecap="round" stroke-dasharray="0.1 0.900" stroke-dashoffset="1" stroke-width="1.7"><animate attributeName="stroke-dashoffset" values="1;0" dur="9s" begin="0.00s" repeatCount="indefinite"/></path>
+<clipPath id="tc5"><rect x="412" y="136" width="368" height="166" rx="20"/></clipPath>
+<g class="rv" style="animation-delay:0.27s"><rect x="412" y="136" width="368" height="166" rx="20" fill="#0A0D18" fill-opacity=".85" stroke="#FFFFFF" stroke-opacity=".08"/><g clip-path="url(#tc5)"><circle cx="780" cy="136" r="149" fill="#38BDF8" opacity=".09"/></g></g>
+<path d="M432.0 136.0H760.0A20 20 0 0 1 780.0 156.0V282.0A20 20 0 0 1 760.0 302.0H432.0A20 20 0 0 1 412.0 282.0V156.0A20 20 0 0 1 432.0 136.0Z" fill="none" stroke="#38BDF8" pathLength="1" stroke-linecap="round" stroke-dasharray="0.1 0.900" stroke-dashoffset="1" stroke-width="7" stroke-opacity=".16"><animate attributeName="stroke-dashoffset" values="1;0" dur="9s" begin="-2.20s" repeatCount="indefinite"/></path><path d="M432.0 136.0H760.0A20 20 0 0 1 780.0 156.0V282.0A20 20 0 0 1 760.0 302.0H432.0A20 20 0 0 1 412.0 282.0V156.0A20 20 0 0 1 432.0 136.0Z" fill="none" stroke="#38BDF8" pathLength="1" stroke-linecap="round" stroke-dasharray="0.1 0.900" stroke-dashoffset="1" stroke-width="1.7"><animate attributeName="stroke-dashoffset" values="1;0" dur="9s" begin="-2.20s" repeatCount="indefinite"/></path>
+<clipPath id="tc6"><rect x="804" y="136" width="368" height="166" rx="20"/></clipPath>
+<g class="rv" style="animation-delay:0.39s"><rect x="804" y="136" width="368" height="166" rx="20" fill="#0A0D18" fill-opacity=".85" stroke="#FFFFFF" stroke-opacity=".08"/><g clip-path="url(#tc6)"><circle cx="1172" cy="136" r="149" fill="#A78BFA" opacity=".09"/></g></g>
+<path d="M824.0 136.0H1152.0A20 20 0 0 1 1172.0 156.0V282.0A20 20 0 0 1 1152.0 302.0H824.0A20 20 0 0 1 804.0 282.0V156.0A20 20 0 0 1 824.0 136.0Z" fill="none" stroke="#A78BFA" pathLength="1" stroke-linecap="round" stroke-dasharray="0.1 0.900" stroke-dashoffset="1" stroke-width="7" stroke-opacity=".16"><animate attributeName="stroke-dashoffset" values="1;0" dur="9s" begin="-4.40s" repeatCount="indefinite"/></path><path d="M824.0 136.0H1152.0A20 20 0 0 1 1172.0 156.0V282.0A20 20 0 0 1 1152.0 302.0H824.0A20 20 0 0 1 804.0 282.0V156.0A20 20 0 0 1 824.0 136.0Z" fill="none" stroke="#A78BFA" pathLength="1" stroke-linecap="round" stroke-dasharray="0.1 0.900" stroke-dashoffset="1" stroke-width="1.7"><animate attributeName="stroke-dashoffset" values="1;0" dur="9s" begin="-4.40s" repeatCount="indefinite"/></path>
+<clipPath id="tc7"><rect x="412" y="326" width="760" height="166" rx="20"/></clipPath>
+<g class="rv" style="animation-delay:0.51s"><rect x="412" y="326" width="760" height="166" rx="20" fill="#0A0D18" fill-opacity=".85" stroke="#FFFFFF" stroke-opacity=".08"/><g clip-path="url(#tc7)"><circle cx="1172" cy="326" r="149" fill="#F472B6" opacity=".09"/></g></g>
+<path d="M432.0 326.0H1152.0A20 20 0 0 1 1172.0 346.0V472.0A20 20 0 0 1 1152.0 492.0H432.0A20 20 0 0 1 412.0 472.0V346.0A20 20 0 0 1 432.0 326.0Z" fill="none" stroke="#F472B6" pathLength="1" stroke-linecap="round" stroke-dasharray="0.1 0.900" stroke-dashoffset="1" stroke-width="7" stroke-opacity=".16"><animate attributeName="stroke-dashoffset" values="1;0" dur="9s" begin="-6.60s" repeatCount="indefinite"/></path><path d="M432.0 326.0H1152.0A20 20 0 0 1 1172.0 346.0V472.0A20 20 0 0 1 1152.0 492.0H432.0A20 20 0 0 1 412.0 472.0V346.0A20 20 0 0 1 432.0 326.0Z" fill="none" stroke="#F472B6" pathLength="1" stroke-linecap="round" stroke-dasharray="0.1 0.900" stroke-dashoffset="1" stroke-width="1.7"><animate attributeName="stroke-dashoffset" values="1;0" dur="9s" begin="-6.60s" repeatCount="indefinite"/></path>
+<g clip-path="url(#tc4)">
+<g><circle cx="358" cy="166" r="70" fill="none" stroke="#2DD4BF" stroke-opacity="0.32" stroke-dasharray="6 10"/><animateTransform attributeName="transform" type="rotate" from="0 358 166" to="360 358 166" dur="30s" repeatCount="indefinite"/></g>
+<g><circle cx="358" cy="166" r="112" fill="none" stroke="#2DD4BF" stroke-opacity="0.24" stroke-dasharray="10 16"/><animateTransform attributeName="transform" type="rotate" from="360 358 166" to="0 358 166" dur="46s" repeatCount="indefinite"/></g>
+<g><circle cx="358" cy="166" r="154" fill="none" stroke="#2DD4BF" stroke-opacity="0.16" stroke-dasharray="14 22"/><animateTransform attributeName="transform" type="rotate" from="0 358 166" to="360 358 166" dur="64s" repeatCount="indefinite"/></g>
+</g>
+<rect x="56" y="174" width="22" height="3" rx="1.5" fill="#2DD4BF" class="rv" style="animation-delay:0.3s"/><text x="88.0" y="180.0" font-size="13" font-weight="600" fill="#2DD4BF" text-anchor="start" class="m rv" style="animation-delay:0.3s" letter-spacing="3">EXPERIENCE</text>
+<clipPath id="odc8"><rect x="48" y="197.0" width="117.0" height="168.0"/></clipPath><g clip-path="url(#odc8)"><g style="transform:translateY(-660.0px);animation:odo 2.1s cubic-bezier(.16,1,.3,1) 0.5s both"><text x="54" y="332.0" font-size="150" font-weight="800" fill="url(#au)">0</text><text x="54" y="497.0" font-size="150" font-weight="800" fill="url(#au)">1</text><text x="54" y="662.0" font-size="150" font-weight="800" fill="url(#au)">2</text><text x="54" y="827.0" font-size="150" font-weight="800" fill="url(#au)">3</text><text x="54" y="992.0" font-size="150" font-weight="800" fill="url(#au)">4</text></g></g>
+<text x="138.0" y="322.0" font-size="110" font-weight="800" fill="url(#au)" text-anchor="start" class="rv" style="animation-delay:1.6s">+</text>
+<text x="56.0" y="380.0" font-size="24" font-weight="700" fill="#F5F7FB" text-anchor="start" class="rv" style="animation-delay:0.6s">years shipping</text>
+<text x="56.0" y="408.0" font-size="20" font-weight="400" fill="#9CA6BF" text-anchor="start" class="rv" style="animation-delay:0.7s">production web apps</text>
+<rect x="56.0" y="434" width="91.9" height="32" rx="16.0" fill="#38BDF8" fill-opacity=".07" stroke="#38BDF8" stroke-opacity=".42"/><circle cx="72.0" cy="450.0" r="3.5" fill="#38BDF8"/><text x="83.0" y="454.9" font-size="14" font-weight="600" fill="#F5F7FB" text-anchor="start">Angular</text>
+<rect x="155.9" y="434" width="77.1" height="32" rx="16.0" fill="#2DD4BF" fill-opacity=".07" stroke="#2DD4BF" stroke-opacity=".42"/><circle cx="171.9" cy="450.0" r="3.5" fill="#2DD4BF"/><text x="182.9" y="454.9" font-size="14" font-weight="600" fill="#F5F7FB" text-anchor="start">React</text>
+<rect x="241.0" y="434" width="114.2" height="32" rx="16.0" fill="#818CF8" fill-opacity=".07" stroke="#818CF8" stroke-opacity=".42"/><circle cx="257.0" cy="450.0" r="3.5" fill="#818CF8"/><text x="268.0" y="454.9" font-size="14" font-weight="600" fill="#F5F7FB" text-anchor="start">TypeScript</text>
+<rect x="440" y="174" width="22" height="3" rx="1.5" fill="#38BDF8" class="rv" style="animation-delay:0.35s"/><text x="472.0" y="180.0" font-size="13" font-weight="600" fill="#38BDF8" text-anchor="start" class="m rv" style="animation-delay:0.35s" letter-spacing="3">CURRENTLY AT</text>
+<text x="440.0" y="230.0" font-size="32" font-weight="700" fill="#F5F7FB" text-anchor="start" class="rv" style="animation-delay:0.45s" letter-spacing="-0.5">LeadRat CRM</text>
+<text x="440.0" y="262.0" font-size="18" font-weight="400" fill="#9CA6BF" text-anchor="start" class="rv" style="animation-delay:0.55s">Building enterprise web apps</text>
+<rect x="688" y="162" width="66" height="28" rx="14" fill="#34D399" fill-opacity=".1" stroke="#34D399" stroke-opacity=".5"/>
+<circle cx="704" cy="176" r="4" fill="#34D399"><animate attributeName="opacity" values="1;.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
+<text x="714.0" y="180.5" font-size="12" font-weight="700" fill="#34D399" text-anchor="start" class="m" letter-spacing="1.5">NOW</text>
+<rect x="832" y="174" width="22" height="3" rx="1.5" fill="#A78BFA" class="rv" style="animation-delay:0.4s"/><text x="864.0" y="180.0" font-size="13" font-weight="600" fill="#A78BFA" text-anchor="start" class="m rv" style="animation-delay:0.4s" letter-spacing="3">BASED IN</text>
+<text x="832.0" y="230.0" font-size="32" font-weight="700" fill="#F5F7FB" text-anchor="start" class="rv" style="animation-delay:0.5s" letter-spacing="-0.5">India</text>
+<text x="832.0" y="262.0" font-size="17" font-weight="500" fill="#9CA6BF" text-anchor="start" class="m rv" style="animation-delay:0.6s">IST · UTC+5:30</text>
+<circle cx="1098" cy="228" r="6" fill="none" stroke="#A78BFA" stroke-width="1.5" opacity="0"><animate attributeName="r" values="6;58" dur="3s" begin="0s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="3s" begin="0s" repeatCount="indefinite"/></circle>
+<circle cx="1098" cy="228" r="6" fill="none" stroke="#A78BFA" stroke-width="1.5" opacity="0"><animate attributeName="r" values="6;58" dur="3s" begin="-1s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="3s" begin="-1s" repeatCount="indefinite"/></circle>
+<circle cx="1098" cy="228" r="6" fill="none" stroke="#A78BFA" stroke-width="1.5" opacity="0"><animate attributeName="r" values="6;58" dur="3s" begin="-2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="3s" begin="-2s" repeatCount="indefinite"/></circle>
+<circle cx="1098" cy="228" r="6" fill="#A78BFA"/><circle cx="1098" cy="228" r="12" fill="#A78BFA" opacity=".25"/>
+<rect x="440" y="362" width="22" height="3" rx="1.5" fill="#F472B6" class="rv" style="animation-delay:0.45s"/><text x="472.0" y="368.0" font-size="13" font-weight="600" fill="#F472B6" text-anchor="start" class="m rv" style="animation-delay:0.45s" letter-spacing="3">NOW BUILDING</text>
+<text x="440.0" y="412.0" font-size="28" font-weight="700" fill="#F5F7FB" text-anchor="start" class="rv" style="animation-delay:0.55s" letter-spacing="-0.5">LLM apps on top of a full stack</text>
+<path d="M483.0 449 H1101.0" stroke="#FFFFFF" stroke-opacity=".14" stroke-width="1.5" class="flow"/>
+<rect x="440.0" y="432" width="86" height="34" rx="17" fill="#38BDF8" fill-opacity=".08" stroke="#38BDF8" stroke-opacity=".4"><animate attributeName="fill-opacity" values=".08;.08;.32;.08;.08" keyTimes="0;0.007;0.057;0.157;1" dur="5.0s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".4;.4;1;.4;.4" keyTimes="0;0.007;0.057;0.157;1" dur="5.0s" repeatCount="indefinite"/></rect>
+<text x="483.0" y="454.5" font-size="15" font-weight="600" fill="#F5F7FB" text-anchor="middle">UI</text>
+<rect x="563.6" y="432" width="86" height="34" rx="17" fill="#818CF8" fill-opacity=".08" stroke="#818CF8" stroke-opacity=".4"><animate attributeName="fill-opacity" values=".08;.08;.32;.08;.08" keyTimes="0;0.184;0.234;0.334;1" dur="5.0s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".4;.4;1;.4;.4" keyTimes="0;0.184;0.234;0.334;1" dur="5.0s" repeatCount="indefinite"/></rect>
+<text x="606.6" y="454.5" font-size="15" font-weight="600" fill="#F5F7FB" text-anchor="middle">API</text>
+<rect x="687.2" y="432" width="86" height="34" rx="17" fill="#A78BFA" fill-opacity=".08" stroke="#A78BFA" stroke-opacity=".4"><animate attributeName="fill-opacity" values=".08;.08;.32;.08;.08" keyTimes="0;0.361;0.411;0.511;1" dur="5.0s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".4;.4;1;.4;.4" keyTimes="0;0.361;0.411;0.511;1" dur="5.0s" repeatCount="indefinite"/></rect>
+<text x="730.2" y="454.5" font-size="15" font-weight="600" fill="#F5F7FB" text-anchor="middle">Agent</text>
+<rect x="810.8" y="432" width="86" height="34" rx="17" fill="#2DD4BF" fill-opacity=".08" stroke="#2DD4BF" stroke-opacity=".4"><animate attributeName="fill-opacity" values=".08;.08;.32;.08;.08" keyTimes="0;0.539;0.589;0.689;1" dur="5.0s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".4;.4;1;.4;.4" keyTimes="0;0.539;0.589;0.689;1" dur="5.0s" repeatCount="indefinite"/></rect>
+<text x="853.8" y="454.5" font-size="15" font-weight="600" fill="#F5F7FB" text-anchor="middle">RAG</text>
+<rect x="934.4" y="432" width="86" height="34" rx="17" fill="#F472B6" fill-opacity=".08" stroke="#F472B6" stroke-opacity=".4"><animate attributeName="fill-opacity" values=".08;.08;.32;.08;.08" keyTimes="0;0.716;0.766;0.866;1" dur="5.0s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".4;.4;1;.4;.4" keyTimes="0;0.716;0.766;0.866;1" dur="5.0s" repeatCount="indefinite"/></rect>
+<text x="977.4" y="454.5" font-size="15" font-weight="600" fill="#F5F7FB" text-anchor="middle">LLM</text>
+<rect x="1058.0" y="432" width="86" height="34" rx="17" fill="#FBBF24" fill-opacity=".08" stroke="#FBBF24" stroke-opacity=".4"><animate attributeName="fill-opacity" values=".08;.08;.32;.08;.08" keyTimes="0;0.893;0.943;1.043;1" dur="5.0s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".4;.4;1;.4;.4" keyTimes="0;0.893;0.943;1.043;1" dur="5.0s" repeatCount="indefinite"/></rect>
+<text x="1101.0" y="454.5" font-size="15" font-weight="600" fill="#F5F7FB" text-anchor="middle">Evals</text>
+<circle r="11" fill="#FFFFFF" opacity=".18"><animateMotion dur="5.0s" repeatCount="indefinite" path="M443.0 449 H1141.0"/></circle>
+<circle r="4" fill="#FFFFFF"><animateMotion dur="5.0s" repeatCount="indefinite" path="M443.0 449 H1141.0"/></circle>
+</g>
+<rect x=".5" y=".5" width="1199" height="519" rx="24" fill="none" stroke="url(#edge)"/>
+<path d="M24.0 1.0H1176.0A23 23 0 0 1 1199.0 24.0V496.0A23 23 0 0 1 1176.0 519.0H24.0A23 23 0 0 1 1.0 496.0V24.0A23 23 0 0 1 24.0 1.0Z" fill="none" stroke="url(#bm)" pathLength="1" stroke-linecap="round" stroke-dasharray="0.09 0.910" stroke-dashoffset="1" stroke-width="7" stroke-opacity=".16"><animate attributeName="stroke-dashoffset" values="1;0" dur="12s" begin="0.00s" repeatCount="indefinite"/></path><path d="M24.0 1.0H1176.0A23 23 0 0 1 1199.0 24.0V496.0A23 23 0 0 1 1176.0 519.0H24.0A23 23 0 0 1 1.0 496.0V24.0A23 23 0 0 1 24.0 1.0Z" fill="none" stroke="url(#bm)" pathLength="1" stroke-linecap="round" stroke-dasharray="0.09 0.910" stroke-dashoffset="1" stroke-width="1.7"><animate attributeName="stroke-dashoffset" values="1;0" dur="12s" begin="0.00s" repeatCount="indefinite"/></path>
+</svg>
